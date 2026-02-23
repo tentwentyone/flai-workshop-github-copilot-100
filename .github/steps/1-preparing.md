@@ -48,7 +48,7 @@ For today's coding though, we will practice with VS Code in a pre-configured dev
 1. Confirm the **Repository** field is your copy of the exercise, not the original, then click the green **Create Codespace** button.
 
    - ✅ Your copy: `/{{full_repo_name}}`
-   - ❌ Original: `/nosportugal/flai-workshop-github-copilot-100`
+   - ❌ Original: `/tentwentyone/flai-workshop-github-copilot-100`
 
 1. Wait a moment for Visual Studio Code to load in your browser.
 
